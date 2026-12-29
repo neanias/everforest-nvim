@@ -266,7 +266,7 @@ highlights.generate_syntax = function(palette, options)
       palette.blue
     ),
     DiagnosticUnderlineHint = syntax_entry(
-      palette.purple,
+      palette.none,
       options.diagnostic_text_highlight and palette.bg_purple or palette.none,
       { styles.undercurl },
       palette.purple
